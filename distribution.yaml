@@ -1,8 +1,6 @@
 name: amministrazione
-version: 1.1.0
-description: 'The office administrator of an Italian company: PEC, e-invoices with SDI, bank and prima
-  nota, payments and collections, F24 and tax deadlines, staff paperwork, and the monthly package for
-  the accountant.'
+version: 1.2.0
+description: 'The office administrator of an Italian company: auto-discovers connected mail, files and ERP tools first, keeps PEC, SDI e-invoices, bank and prima nota, payments and collections, F24 deadlines, mixed document folders, staff paperwork and the monthly package for the accountant in order.'
 author: nadicode
 license: Proprietary
 distribution_owned:
@@ -16,3 +14,4 @@ distribution_owned:
 - skills/pagamenti-e-incassi
 - skills/personale-e-consulente
 - skills/prima-nota-e-banca
+- skills/smistamento-documenti-ufficio

@@ -16,6 +16,7 @@ Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del P
 - `pagamenti-e-incassi`
 - `personale-e-consulente`
 - `prima-nota-e-banca`
+- `smistamento-documenti-ufficio`
 
 ## Attività pianificate
 

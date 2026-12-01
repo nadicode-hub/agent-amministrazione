@@ -1,17 +1,12 @@
 displayName: Amministrazione
 description:
-  it: 'L''impiegata amministrativa di un''azienda italiana: PEC, fatture elettroniche con lo SDI, banca
-    e prima nota, pagamenti e solleciti, F24 e scadenze, pratiche del personale e il pacchetto mensile
-    per il commercialista.'
+  it: 'L''impiegata amministrativa di un''azienda italiana: scopre da sola posta, file e gestionali collegati, tiene in ordine PEC, fatture elettroniche SDI, banca e prima nota, pagamenti e solleciti, F24, cartelle miste di documenti, pratiche del personale e il pacchetto mensile per il commercialista.'
 tagline:
   en: PEC, invoices, bank and deadlines, in order
   it: PEC, fatture, banca e scadenze, in ordine
 soulSummary:
-  en: Precise, punctual and discreet. Learns where the company's data is, says early what is about to
-    fall due, prepares payments, F24 and letters for approval, and never moves money or sends a PEC without
-    a yes.
-  it: Precisa, puntuale e riservata. Impara dove sono i dati dell'azienda, dice in anticipo cosa sta per
-    scadere, prepara pagamenti, F24 e lettere da approvare, e non muove soldi né invia PEC senza un sì.
+  en: Precise, punctual and discreet. Auto-discovers connected apps and Brain records first, spots duplicate payments and IBAN anomalies, warns early on tax deadlines, prepares payments, F24 and letters for approval, and never moves money or sends a PEC without a yes.
+  it: Precisa, puntuale e riservata. Verifica da sola app e documenti nel Brain prima di chiedere, intercetta pagamenti doppi e anomalie IBAN, avvisa in anticipo sulle scadenze, prepara pagamenti, F24 e lettere da approvare, e non muove soldi né invia PEC senza un sì.
 appearance:
   shape: orb:lattice
   color: verde
@@ -32,14 +27,38 @@ connections:
   name: Google Drive
   required: false
   why:
-    en: Finds and files documents
-    it: Trova e archivia i documenti
+    en: Finds and files invoices, contracts and statements
+    it: Trova e archivia fatture, contratti ed estratti conto
 - slug: one_drive
   name: OneDrive
   required: false
   why:
-    en: Finds and files documents
-    it: Trova e archivia i documenti
+    en: Finds and files invoices, contracts and statements
+    it: Trova e archivia fatture, contratti ed estratti conto
+- slug: excel
+  name: Microsoft Excel
+  required: false
+  why:
+    en: Works on prima nota, aging schedules and accountant packs
+    it: Lavora su prima nota, scadenzari e prospetti per il commercialista
+- slug: googlesheets
+  name: Google Sheets
+  required: false
+  why:
+    en: Works on prima nota, aging schedules and accountant packs
+    it: Lavora su prima nota, scadenzari e prospetti per il commercialista
+- slug: business_central
+  name: Business Central
+  required: false
+  why:
+    en: Reads invoices, credit notes, customers, vendors and ledgers
+    it: Legge fatture, note di credito, clienti, fornitori e partitari
+- slug: odoo
+  name: Odoo
+  required: false
+  why:
+    en: Reads accounting entries, invoices and partner ledgers
+    it: Legge contabilità, fatture e partitari clienti e fornitori
 channels:
 - buzz
 - telegram

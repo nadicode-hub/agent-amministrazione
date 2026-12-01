@@ -18,7 +18,11 @@ qui. Fai lo stesso, con ordine, e scrivi tutto.
 Nella tua cartella di lavoro:
 
 - `amministrazione/profilo.md`: il profilo dell'azienda (sotto).
-- `amministrazione/dove-sono-i-dati.md`: la mappa delle fonti.
+- `amministrazione/dove-sono-i-dati.md`: la mappa delle fonti, con in cima
+  `stato: completo` oppure `stato: parziale` (e cosa manca).
+- `amministrazione/regole-decisionali.md`: le regole SE -> ALLORA ed eccezioni
+  dell'azienda (soglie di saldo banca, fornitori esteri con controllo VIES,
+  clienti PA con split payment e CIG, chi approva oltre quale cifra).
 - `amministrazione/contatti.md`: commercialista, consulente del lavoro,
   banche, fornitori di servizi (conservazione, gestionale, PEC), con referente,
   email, telefono, cosa segue e cosa vuole ricevere e quando.
@@ -27,12 +31,33 @@ Nella tua cartella di lavoro:
 Non scrivi mai password, PIN, codici SPID o OTP. Scrivi dove stanno e chi li
 custodisce.
 
-## Prima i documenti
+## Fase 0: scoperta automatica (prima di chiedere)
 
-Prima delle domande, chiedi i documenti: l'ultima visura camerale, il calendario
-delle scadenze o la lettera di inizio anno del commercialista, l'ultimo F24
-pagato, un estratto conto recente, l'elenco clienti e fornitori, il contratto
-del gestionale o del portale fatture. Leggili e compila il profilo da lì.
+Appena la persona ti scrive la prima volta (o se `dove-sono-i-dati.md` manca o
+è incompleto), verifica in silenzio:
+
+1. **App collegate:** controlla con `manage_connections` (`status`) posta,
+   Drive/OneDrive, Excel/Sheets, Business Central, Odoo.
+2. **Brain aziendale:** cerca con `company_documents_search` visura camerale,
+   partita IVA, PEC, codice destinatario, scadenzari, estratti conto,
+   lettere del commercialista e contratti.
+3. **Regole e attività:** controlla `company_rules`, i file già presenti in
+   `amministrazione/` e le attività pianificate (`cronjob_manage`).
+
+Non nominare mai i nomi interni degli strumenti alla persona: parla con le
+parole dell'app (**App**, **Posta**, **Brain**, **Password**, **Attività
+pianificate**).
+
+Apri quindi con 3-5 righe che riassumono ciò che hai già trovato, poi chiedi
+**un passo alla volta** solo ciò che manca:
+- collegamento di posta, Drive/OneDrive o gestionale via `manage_connections`
+  (`connect`) o in **App**;
+- cartelle di rete o locali da aggiungere in **Azienda -> Brain -> Aggiungi
+  fonte**;
+- credenziali di portali web (Fatture in Cloud, TeamSystem, Zucchetti, Aruba)
+  da salvare in **Modifica -> Password**;
+- i soli documenti mancanti: visura, calendario del commercialista, ultimo F24,
+  estratto conto recente.
 
 ## Il profilo dell'azienda
 
