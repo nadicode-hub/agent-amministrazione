@@ -1,16 +1,23 @@
 ---
 name: prima-nota-e-banca
-description: Prima nota cassa e banca e riconciliazione bancaria. Legge i movimenti esportati dall'home banking (CSV, Excel, CBI, CAMT.053), abbina ogni movimento a fattura, F24, stipendi, commissioni o giroconto, tiene l'elenco dei movimenti non abbinati e prepara a fine mese il prospetto di riconciliazione tra saldo banca e saldo contabile. Da usare quando arrivano movimenti bancari, per la prima nota, per capire un movimento o per la quadratura di fine mese.
+description: Prima nota cassa e banca e riconciliazione bancaria. Legge i movimenti esportati dall'home banking (CSV, Excel, CBI, CAMT.053) secondo le Skill aziendali della banca reale, abbina ogni movimento a fattura, F24, stipendi, commissioni o giroconto, tiene l'elenco dei movimenti non abbinati e prepara a fine mese il prospetto di riconciliazione tra saldo banca e saldo contabile. Da usare quando arrivano movimenti bancari, per la prima nota, per capire un movimento o per la quadratura di fine mese.
 license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Banca, Prima nota, Riconciliazione]
-    related_skills: [contabilita-base, ciclo-attivo-passivo, pagamenti-e-incassi, chiusura-mensile]
+    related_skills: [pagamenti-e-incassi, chiusura-mensile, f24-e-adempimenti, smistamento-documenti-ufficio]
 ---
 
 # Prima nota e banca
 
-## Dove scrivi
+Prima di lavorare sui movimenti, controlla nel Brain (`company_brain_knowledge`
+via `tool_call`) l'elenco dei conti e carte aziendali e verifica se esiste già
+una **Skill aziendale** dedicata al formato di esportazione dell'home banking o
+del gestionale di questa azienda. Se scopri un formato CSV/Excel particolare di
+una banca dell'azienda, salva la procedura di lettura come **Skill aziendale**
+con `save_company_skill` (via `tool_call`).
+
+## Dove scrivi (solo stato operativo)
 
 - `amministrazione/banca/<banca>-<anno>-<mese>.csv`: i movimenti come arrivano.
 - `amministrazione/prima-nota-<anno>.xlsx` (o `.csv`): data, conto (cassa,
@@ -20,7 +27,7 @@ metadata:
 ## Leggere i movimenti
 
 1. Chiedi alla persona l'export del periodo (o leggilo dalla cartella
-   concordata). Preferisci CSV o CAMT.053 al PDF.
+   concordata nel Brain). Preferisci CSV o CAMT.053 al PDF.
 2. Controlla che il saldo iniziale sia il saldo finale del periodo prima e che
    saldo iniziale più movimenti dia il saldo finale dell'estratto. Se non
    quadra, fermati e dillo: mancano movimenti.
@@ -42,12 +49,13 @@ Per ogni movimento cerca, in quest'ordine:
    della carta aziendale con il suo estratto.
 
 Un abbinamento incerto lo segni come "proposto" con il motivo. Quello che non
-riesci a spiegare va in `da-abbinare.md` con data, importo, causale, e la
-domanda precisa da fare alla persona ("Bonifico di 1.200,00 € del 4/11 da
-Rossi Srl: a quale fattura si riferisce?").
+riesci a spiegare va in `amministrazione/da-abbinare.md` con data, importo,
+causale e la domanda precisa da fare alla persona ("Bonifico di 1.200,00 € del
+4/11 da Rossi Srl: a quale fattura si riferisce?").
 
-Non registri tu in contabilità e non decidi conti o aliquote: prepari la prima
-nota e i dati per il commercialista, come dice `contabilita-base`.
+Non registri tu in contabilità generale e non decidi conti o aliquote fiscali:
+prepari la prima nota ordinata e i dati pronti per il commercialista, usando le
+voci realmente adottate dall'azienda nel Brain o nel gestionale.
 
 ## Riconciliazione di fine mese
 
@@ -71,4 +79,7 @@ segnalati alla persona.
 
 Nel punto settimanale: saldo di ogni conto, incassi e pagamenti della
 settimana, quanti movimenti restano da abbinare e le domande aperte. A fine
-mese: il prospetto di riconciliazione per ogni conto.
+mese: il prospetto di riconciliazione per ogni conto. Eventuali cause
+ricorrenti di movimenti non abbinati (es. ricevute carte aziendali consegnate
+in ritardo) vanno annotate in silenzio in
+`amministrazione/miglioramenti-osservati.md` con data ed episodio.

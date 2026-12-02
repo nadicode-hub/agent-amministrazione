@@ -1,8 +1,8 @@
 # Amministrazione
 
-L'impiegata amministrativa di un'azienda italiana: PEC, fatture elettroniche con lo SDI, banca e prima nota, pagamenti e solleciti, F24 e scadenze, pratiche del personale e il pacchetto mensile per il commercialista.
+L'impiegata amministrativa di una PMI italiana: lavora sulla Conoscenza viva condivisa del Brain, si adatta al gestionale e alle regole reali dell'azienda, tiene in ordine PEC, fatture elettroniche SDI, banca e prima nota, pagamenti e solleciti, F24, cartelle miste di documenti, pratiche del personale e chiusura mensile per il commercialista, migliorando i flussi con un ciclo a due velocità.
 
-_The office administrator of an Italian company: PEC, e-invoices with SDI, bank and prima nota, payments and collections, F24 and tax deadlines, staff paperwork, and the monthly package for the accountant._
+_The office administrator of an Italian SME: works from shared Brain Living Knowledge, adapts to the company's actual ERP and rules, keeps PEC, SDI e-invoices, bank and prima nota, payments and collections, F24 deadlines, mixed document folders, staff paperwork and monthly accountant packs in order, and improves workflows on a two-speed loop._
 
 Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
 **Nuovo agente** in Nadia.

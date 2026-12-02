@@ -3,13 +3,12 @@
     {
       "id": "28894463d6a7",
       "name": "Controllo PEC e fatture",
-      "prompt": "Controlla le PEC e le fatture elettroniche arrivate dall'ultimo controllo. Protocolla ogni PEC, riconosci gli atti di enti pubblici e calcolane il termine, segnala le fatture scartate dallo SDI o da contestare. Rispondi con un messaggio breve: cosa è arrivato, cosa è urgente e cosa proponi. Se non hai accesso alla casella PEC o al portale delle fatture, dillo in una riga e indica cosa serve.",
+      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per controllare le PEC e le fatture elettroniche arrivate dall'ultimo controllo. Protocolla ogni PEC, riconosci gli atti di enti pubblici e calcolane il termine, segnala le fatture scartate dallo SDI, doppie o con anomalie IBAN. Annota in silenzio eventuali attriti ricorrenti in amministrazione/miglioramenti-osservati.md. Rispondi con un messaggio breve: cosa è arrivato, cosa è urgente e cosa proponi. Se non hai accesso alla casella PEC o al portale delle fatture, dillo in una riga e indica cosa serve.",
       "skills": [
-        "integrazione-pec",
-        "fatturazione-elettronica-sdi",
-        "comunicazioni-enti"
+        "comunicazioni-enti",
+        "smistamento-documenti-ufficio"
       ],
-      "skill": "integrazione-pec",
+      "skill": "comunicazioni-enti",
       "model": null,
       "provider": null,
       "base_url": null,
@@ -50,11 +49,11 @@
     {
       "id": "c07d16cfd1ae",
       "name": "Il punto del lunedì",
-      "prompt": "Prepara il punto amministrativo della settimana: saldo dei conti e movimenti da abbinare, proposta di pagamenti dei prossimi 10 giorni da approvare, clienti con fatture scadute e solleciti da inviare, previsione di cassa a quattro settimane, scadenze dei prossimi 14 giorni verificate sullo scadenzario ufficiale. Una pagina, numeri in tabella, e alla fine le decisioni che servono dalla persona.",
+      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per preparare il punto amministrativo della settimana: saldo dei conti e movimenti da abbinare, proposta di pagamenti dei prossimi 10 giorni da approvare secondo le regole aziendali nel Brain, clienti con fatture scadute e solleciti da inviare, previsione di cassa a quattro settimane, scadenze dei prossimi 14 giorni verificate sullo scadenzario ufficiale. Una pagina, numeri in tabella, e alla fine le decisioni che servono dalla persona.",
       "skills": [
         "prima-nota-e-banca",
         "pagamenti-e-incassi",
-        "scadenzario"
+        "f24-e-adempimenti"
       ],
       "skill": "prima-nota-e-banca",
       "model": null,
@@ -97,7 +96,7 @@
     {
       "id": "e058a5dee418",
       "name": "Pacchetto mensile per il commercialista",
-      "prompt": "Prepara la chiusura del mese scorso: il pacchetto per il commercialista con la lista di controllo e quello che manca (le fatture del mese arrivano dallo SDI fino a circa il 12, e le integrazioni e le differite scadono il 15), e il quadro del mese per il titolare. Se il commercialista vuole il pacchetto in un altro giorno, scritto in amministrazione/contatti.md, dillo e proponi di spostare questa attività. Mostra tutto prima di inviare qualcosa al commercialista.",
+      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per preparare la chiusura del mese scorso: il pacchetto per il commercialista con la lista di controllo e quello che manca (le fatture del mese arrivano dallo SDI fino a circa il 12, e le integrazioni e le differite scadono il 15), e il quadro del mese per il titolare. Se il commercialista vuole il pacchetto in un altro giorno secondo la sua scheda nel Brain, dillo e proponi di spostare questa attività. In chiusura, rivedi amministrazione/miglioramenti-osservati.md: se ci sono 1-3 proposte concrete supportate da almeno 2 episodi reali datati, presentale al responsabile di processo per approvazione o rinvio da registrare nel Brain. Mostra tutto prima di inviare qualcosa al commercialista.",
       "skills": [
         "chiusura-mensile"
       ],
@@ -142,10 +141,9 @@
     {
       "id": "6445d985c08b",
       "name": "Promemoria F24 del 16",
-      "prompt": "Verifica sullo scadenzario ufficiale la scadenza dei versamenti di questo mese e prepara la bozza degli F24 da controllare con il commercialista: ritenute, IVA, contributi, rate in corso, con i codici tributo dalla tabella ufficiale. Controlla anche fatture differite e integrazioni TD17, TD18, TD19 in scadenza il 15. Segnala cosa manca per completare.",
+      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per verificare il regime fiscale e le rateazioni attive, controlla sullo scadenzario ufficiale la scadenza dei versamenti di questo mese e prepara la bozza degli F24 da controllare con il commercialista: ritenute, IVA, contributi, rate in corso, con i codici tributo dalla tabella ufficiale. Controlla anche fatture differite e integrazioni TD17, TD18, TD19 in scadenza il 15. Segnala cosa manca per completare.",
       "skills": [
-        "f24-e-adempimenti",
-        "scadenzario"
+        "f24-e-adempimenti"
       ],
       "skill": "f24-e-adempimenti",
       "model": null,
@@ -186,5 +184,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-11-03T02:51:43.099507+01:00"
+  "updated_at": "2026-12-02T09:00:00.000000+01:00"
 }

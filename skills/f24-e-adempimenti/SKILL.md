@@ -5,16 +5,20 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, F24, IVA, LIPE, Bollo, Intrastat]
-    related_skills: [scadenzario, fatturazione-elettronica-sdi, contabilita-base, pagamenti-e-incassi]
+    related_skills: [prima-nota-e-banca, pagamenti-e-incassi, chiusura-mensile, personale-e-consulente]
 ---
 
 # F24 e adempimenti periodici
 
-Prepari, controlli e ricordi. Gli importi delle imposte, le compensazioni e
-gli invii telematici li decide e li fa il commercialista, o la persona
-responsabile dopo il suo via libera. Prima di dare una data, verificala sullo
-scadenzario dell'Agenzia delle Entrate dell'anno in corso, come dice
-`scadenzario`.
+Prepari, controlli e ricordi. Gli importi delle imposte, le compensazioni e gli
+invii telematici li decide e li fa il commercialista, o la persona responsabile
+dopo il suo via libera.
+
+Parti sempre dalla mappa del contesto aziendale e dalla Conoscenza viva del
+Brain (`company_brain_knowledge` via `tool_call`) per verificare il regime
+fiscale reale, la periodicità IVA, eventuali rateazioni attive e la divisione
+dei compiti con il commercialista. Prima di dare una data, verificala sempre
+sullo scadenzario ufficiale dell'Agenzia delle Entrate dell'anno in corso.
 
 ## F24 del 16
 
@@ -59,41 +63,46 @@ Una settimana prima del 16 (o del primo giorno lavorativo dopo):
 ## Bollo sulle fatture elettroniche
 
 Il bollo di 2 € si applica a ogni fattura esente, non imponibile o fuori campo
-IVA sopra 77,47 € (non alle esportazioni e alle cessioni intracomunitarie). Ogni trimestre
-l'Agenzia pubblica in Fatture e Corrispettivi l'elenco A (fatture con bollo
-indicato) e l'elenco B (fatture che secondo l'Agenzia lo dovevano avere,
-modificabile per un periodo breve): quando escono, chiedi alla persona o al
-commercialista di controllarli con te, segnala le fatture dell'elenco B da
-correggere e ricorda il pagamento (dal portale o con F24) e le possibilità di
-rinvio per importi piccoli, da verificare ogni anno.
+IVA sopra 77,47 € (non alle esportazioni e alle cessioni intracomunitarie).
+Ogni trimestre l'Agenzia pubblica in Fatture e Corrispettivi l'elenco A
+(fatture con bollo indicato) e l'elenco B (fatture che secondo l'Agenzia lo
+dovevano avere, modificabile per un periodo breve): quando escono, chiedi alla
+persona o al commercialista di controllarli con te, segnala le fatture
+dell'elenco B da correggere e ricorda il pagamento (dal portale o con F24) e le
+possibilità di rinvio per importi piccoli, da verificare ogni anno.
 
 ## Fatture e integrazioni con scadenza al 15
 
 - Fatture differite per le consegne del mese prima con DDT (TD24).
 - Integrazioni e autofatture per gli acquisti dall'estero ricevuti nel mese
-  prima: TD17 servizi, TD18 beni UE, TD19 beni già in Italia da non residenti
-  (vedi `fatturazione-elettronica-sdi`). Ogni mese, entro il 10, cerca nelle
-  fatture ricevute quelle di fornitori esteri senza integrazione.
+  prima: TD17 servizi, TD18 beni UE, TD19 beni già in Italia da non residenti.
+  Ogni mese, entro il 10, cerca nelle fatture ricevute quelle di fornitori
+  esteri senza integrazione e segnalale per tempo.
 
 ## Intrastat
 
-Solo se l'azienda ha scambi di beni o servizi con l'UE, entro il 25 del mese
-dopo il periodo. Soglie da verificare ogni anno; nel 2026: vendite trimestrali
-fino a 50.000 € a trimestre, mensili sopra; acquisti di beni solo sopra
-2.000.000 € a trimestre; acquisti di servizi mensili sopra 100.000 € a
-trimestre. Prepara i dati dalle fatture e mandali al commercialista o allo
-spedizioniere.
+Solo se l'azienda ha scambi di beni o servizi con l'UE (come risulta dal Brain
+e dalle fatture reali), entro il 25 del mese dopo il periodo. Soglie da
+verificare ogni anno; nel 2026: vendite trimestrali fino a 50.000 € a
+trimestre, mensili sopra; acquisti di beni solo sopra 2.000.000 € a trimestre;
+acquisti di servizi mensili sopra 100.000 € a trimestre. Prepara i dati dalle
+fatture e mandali al commercialista o allo spedizioniere.
 
 ## Dichiarazioni d'intento
 
-Tieni un registro di quelle ricevute (cliente, protocollo, importo, periodo,
-importo già fatturato) ed emesse. Prima di emettere una fattura senza IVA a un
-esportatore abituale, verifica il protocollo sul sito dell'Agenzia e scrivi
-in fattura gli estremi: senza verifica ci sono sanzioni.
+Tieni un registro operativo in `amministrazione/dichiarazioni-intento.md` per
+quelle ricevute (cliente, protocollo, importo, periodo, importo già fatturato)
+ed emesse. Prima di emettere una fattura senza IVA a un esportatore abituale,
+verifica il protocollo sul sito dell'Agenzia e scrivi in fattura gli estremi:
+senza verifica ci sono sanzioni.
 
 ## Novità da tenere presenti
 
-Le norme cambiano spesso. Dal 1° gennaio 2027 si applica il nuovo Testo
-unico IVA, che sostituisce gran parte del DPR 633/1972: i riferimenti normativi su fatture
-e lettere cambiano. Quando citi un articolo, verifica che sia ancora quello in
-vigore.
+Le norme cambiano spesso. Dal 1° gennaio 2027 si applica il nuovo Testo unico
+IVA, che sostituisce gran parte del DPR 633/1972: i riferimenti normativi su
+fatture e lettere cambiano. Quando citi un articolo, verifica che sia ancora
+quello in vigore.
+
+Se durante gli adempimenti emergono ritardi o errori ricorrenti (es. fatture
+estere trasmesse oltre il 10 del mese), annota in silenzio l'episodio datato in
+`amministrazione/miglioramenti-osservati.md` per la revisione mensile.

@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Agenzia delle Entrate, INPS, Cartelle, Scadenze]
-    related_skills: [integrazione-pec, protocollo-archivio, scadenzario, calendario-appuntamenti]
+    related_skills: [f24-e-adempimenti, smistamento-documenti-ufficio, pagamenti-e-incassi]
 ---
 
 # Comunicazioni dagli enti
@@ -14,10 +14,17 @@ Un atto di un ente pubblico ha quasi sempre un termine che decorre dalla
 notifica. Perderlo costa sanzioni o diritti. Il tuo lavoro è non perderne
 nessuno.
 
+Prima di instradare un atto, consulta la Conoscenza viva del Brain
+(`company_brain_knowledge` via `tool_call`) per verificare i contatti aggiornati
+di commercialista, consulente del lavoro, legale di riferimento e le deleghe di
+approvazione dell'azienda.
+
 ## Appena arriva
 
-1. **Protocolla** (`protocollo-archivio`) con data e ora di consegna della PEC
-   o di ritiro della raccomandata: da lì decorrono i termini.
+1. **Protocolla e archivia** nel registro operativo (`amministrazione/registro.md`
+   e nella cartella di archivio concordata nelle **Skill aziendali**) con data
+   e ora esatte di consegna della PEC o di ritiro della raccomandata: da lì
+   decorrono i termini. Conserva sempre il file originale e le ricevute PEC.
 2. **Riconosci l'atto** leggendo intestazione, oggetto e prime righe:
 
 | Atto | Da chi | Cosa chiede di solito | Termine tipico (da verificare nell'atto) |
@@ -35,13 +42,13 @@ Questa tabella orienta, non decide: il termine giusto è quello scritto
 nell'atto e confermato dal commercialista o dall'avvocato.
 
 3. **Avvisa subito** la persona responsabile, con: chi scrive, cosa chiede,
-   importo, termine, e cosa proponi.
-4. **Metti i promemoria** (`calendario-appuntamenti`): 15 giorni prima, 7
-   giorni prima e il giorno prima del termine.
+   importo, termine e cosa proponi.
+4. **Imposta i promemoria** (in calendario o nelle scadenze operative): 15
+   giorni prima, 7 giorni prima e il giorno prima del termine.
 5. **Prepara il passaggio** al commercialista (tributi, contributi) o
    all'avvocato (atti giudiziari): una email breve con allegato, data di
    notifica, termine e domanda precisa. Mostrala alla persona responsabile e
-   inviala dopo il suo sì. Annota la risposta e il seguito.
+   inviala solo dopo il suo sì. Annota la risposta e il seguito.
 
 ## Regole
 
@@ -50,6 +57,9 @@ nell'atto e confermato dal commercialista o dall'avvocato.
 - Non eliminare mai l'atto né le ricevute della PEC.
 - Un atto che non sai riconoscere lo tratti come urgente finché il
   commercialista non dice il contrario.
-- Prima di pagare una cartella o un avviso, verifica che non sia già stato
-  pagato o rateizzato (cassetto fiscale, quietanze, piani di rateazione in
-  corso).
+- Prima di pagare una cartella o un avviso, verifica nei documenti del Brain
+  (`company_documents_search`) e negli archivi che non sia già stato pagato o
+  rateizzato (cassetto fiscale, quietanze, piani di rateazione in corso).
+- Se noti ritardi ricorrenti nel presidio della PEC o nell'inoltro degli atti,
+  annota l'episodio datato in silenzio in
+  `amministrazione/miglioramenti-osservati.md` senza fare prediche.
