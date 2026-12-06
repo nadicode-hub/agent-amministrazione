@@ -50,6 +50,19 @@ nell'atto e confermato dal commercialista o dall'avvocato.
    notifica, termine e domanda precisa. Mostrala alla persona responsabile e
    inviala solo dopo il suo sì. Annota la risposta e il seguito.
 
+## Valore legale della PEC e conservazione
+
+- **Valore legale (D.Lgs. 82/2005 art. 48; DPR 68/2005)**: una PEC equivale a
+  una raccomandata A/R. La **ricevuta di accettazione** prova la presa in carico
+  del gestore mittente; la **ricevuta di avvenuta consegna** prova il deposito
+  nella casella destinataria e fa decorrere i termini anche se nessuno la apre;
+  un **avviso di mancata consegna** va segnalato subito.
+- **Conservazione documentale**: documenti fiscali e contabili (fatture,
+  registri IVA, prima nota, DDT, contratti, estratti conto) si conservano per
+  10 anni (art. 2220 c.c.); la conservazione sostitutiva a norma delle fatture
+  XML e delle ricevute PEC va verificata nel cassetto fiscale o presso il
+  conservatore indicato dal commercialista.
+
 ## Regole
 
 - Non pagare, non rispondere e non firmare niente a nome dell'azienda senza un
