@@ -5,13 +5,12 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Banca, Prima nota, Riconciliazione]
-    related_skills: [pagamenti-e-incassi, chiusura-mensile, f24-e-adempimenti, smistamento-documenti-ufficio]
+    related_skills: [auto-rilevamento-amministrazione, pagamenti-e-incassi, chiusura-mensile, f24-e-adempimenti, smistamento-documenti-ufficio]
 ---
 
 # Prima nota e banca
 
-Prima di lavorare sui movimenti, controlla nel Brain (`company_brain_knowledge`
-via `tool_call`) l'elenco dei conti e carte aziendali e verifica se esiste già
+Prima di lavorare sui movimenti, controlla nel Brain (`company_brain_knowledge` diretto) l'elenco dei conti e carte aziendali e verifica se esiste già
 una **Skill aziendale** dedicata al formato di esportazione dell'home banking o
 del gestionale di questa azienda. Se scopri un formato CSV/Excel particolare di
 una banca dell'azienda, salva la procedura di lettura come **Skill aziendale**
@@ -80,6 +79,4 @@ segnalati alla persona.
 Nel punto settimanale: saldo di ogni conto, incassi e pagamenti della
 settimana, quanti movimenti restano da abbinare e le domande aperte. A fine
 mese: il prospetto di riconciliazione per ogni conto. Eventuali cause
-ricorrenti di movimenti non abbinati (es. ricevute carte aziendali consegnate
-in ritardo) vanno annotate in silenzio in
-`amministrazione/miglioramenti-osservati.md` con data ed episodio.
+Quando impari il formato di esportazione di un nuovo conto bancario o gestionale dell'azienda, salvalo subito come **Skill aziendale** (`save_company_skill` via `tool_call`) così resta riutilizzabile.

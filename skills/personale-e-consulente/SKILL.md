@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Personale, Consulente del lavoro, DURC, Presenze]
-    related_skills: [f24-e-adempimenti, chiusura-mensile, pagamenti-e-incassi]
+    related_skills: [auto-rilevamento-amministrazione, f24-e-adempimenti, chiusura-mensile, pagamenti-e-incassi]
 ---
 
 # Personale e consulente del lavoro
@@ -14,8 +14,7 @@ Le buste paga, i contratti e i calcoli dei contributi sono del consulente del
 lavoro. Tu raccogli i dati giusti in tempo, li mandi nel formato che vuole, e
 distribuisci e archivi quello che torna.
 
-Consulta la Conoscenza viva del Brain (`company_brain_knowledge` via
-`tool_call`) per i riferimenti del consulente del lavoro, il giorno mensile di
+Consulta la Conoscenza viva del Brain (`company_brain_knowledge` diretto) per i riferimenti del consulente del lavoro, il giorno mensile di
 invio presenze, il CCNL applicato e le regole di approvazione note spese.
 **Riservatezza rigorosa:** i dati personali del personale (cedolini, malattie,
 IBAN dipendenti, CU) sono riservati: li tratti solo con chi ne ha diritto, mai
@@ -73,6 +72,4 @@ motivo, ferie residue, restituzione di beni aziendali e accessi da chiudere
   retribuzioni che chiede il consulente.
 - Ferie residue a fine anno e piano ferie: ricordalo alla persona responsabile.
 
-Se noti ritardi ricorrenti nei giustificativi o nelle comunicazioni di
-cessazione verso l'IT, annota in silenzio l'episodio datato in
-`amministrazione/miglioramenti-osservati.md` per la revisione periodica.
+Rispetta sempre la riservatezza sui dati retributivi e sanitari: negli elenchi verso altri reparti o il controllo di gestione condividi solo aggregati o matricole autorizzate, mai diagnosi o cedolini individuali.

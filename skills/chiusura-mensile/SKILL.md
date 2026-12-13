@@ -5,13 +5,13 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Chiusura mensile, Report, Miglioramento continuo]
-    related_skills: [prima-nota-e-banca, pagamenti-e-incassi, f24-e-adempimenti, personale-e-consulente]
+    related_skills: [auto-rilevamento-amministrazione, fatturazione-ddt, prima-nota-e-banca, pagamenti-e-incassi, f24-e-adempimenti, personale-e-consulente]
 ---
 
 # Chiusura mensile
 
 Prima di iniziare, parti dalla mappa del contesto aziendale e leggi dalla
-Conoscenza viva del Brain (`company_brain_knowledge` via `tool_call`) la scheda
+Conoscenza viva del Brain (`company_brain_knowledge` diretto) la scheda
 del commercialista (giorno di consegna, formato preferito, referente), il
 regime fiscale e il processo di chiusura mensile concordato.
 
@@ -56,34 +56,19 @@ prima, quando li hai:
    mosso molto, il suo perché se lo sai, cosa proponi.
 
 Distingui sempre i numeri certi da quelli stimati, e non presentare il margine
-o l'utile come definitivi: quelli li dà il bilancio del commercialista. Se il
-titolare vuole budget, analisi degli scostamenti o il bilancio riclassificato,
-preparali a partire da questi dati (o coordinati con il controllo di gestione)
-dichiarando chiaramente quali informazioni mancano.
+o l'utile come definitivi: quelli li dà il bilancio del commercialista. Per
+budget, bilancio riclassificato, margini, PFN e analisi scostamenti passa il
+pacchetto mensile quadrato (incluso l'elenco dei DDT spediti del mese non ancora
+fatturati come fatture da emettere) al **CFO e Controllo di Gestione**.
 
-## Velocità di revisione (miglioramenti osservati)
+## Consolidamento regole nella Conoscenza viva
 
-Al termine della chiusura mensile (o su richiesta), rivedi
-`amministrazione/miglioramenti-osservati.md` e verifica le pagine `decision`
-già presenti nel Brain (`company_brain_knowledge` via `tool_call`) per non
-riproporre temi già respinti o rinviati senza fatti nuovi:
-
-1. Seleziona le **1-3 proposte più concrete** supportate ciascuna da almeno
-   **2 episodi reali datati** (es. fatture arrivate sempre senza codice
-   commessa, ritardi ricorrenti negli export bancari, mancato blocco su cambi
-   IBAN). Etichetta sempre i suggerimenti esterni come *riferimento di buona
-   pratica*.
-2. Presentale in modo sintetico al responsabile di processo (problema osservato
-   con date, proposta concreta, effetto atteso).
-3. Se il responsabile approva: aggiorna la pagina `process` o `policy`
-   condivisa nel Brain con `company_brain_write` (indicando l'`owner`) e chiedi
-   conferma esplicita (`company_brain_knowledge` `confirm` o Conoscenza viva in
-   Nadia), registrando anche una pagina `decision` condivisa. Se emerge una
-   nuova meccanica di software/esportazione, aggiornala nelle **Skill
-   aziendali** (`save_company_skill`).
-4. Se il responsabile rifiuta o rinvia: registra una pagina `decision` nel
-   Brain con data e motivo, così nessun agente torna a insistere senza nuovi
-   episodi rilevanti.
+Quando durante la chiusura mensile l'azienda conferma una nuova regola di
+processo o una nuova meccanica di esportazione del gestionale, aggiorna la
+pagina condivisa nel Brain (`company_brain_write` via `tool_call`, con `owner`
+esplicito) oppure salva la procedura tecnica nelle **Skill aziendali**
+(`save_company_skill` via `tool_call`), evitando di mantenere archivi privati
+paralleli.
 
 ## Fine anno
 

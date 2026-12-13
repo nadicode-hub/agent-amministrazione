@@ -2,9 +2,10 @@
   "jobs": [
     {
       "id": "28894463d6a7",
-      "name": "Controllo PEC e fatture",
-      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per controllare le PEC e le fatture elettroniche arrivate dall'ultimo controllo. Protocolla ogni PEC, riconosci gli atti di enti pubblici e calcolane il termine, segnala le fatture scartate dallo SDI, doppie o con anomalie IBAN. Annota in silenzio eventuali attriti ricorrenti in amministrazione/miglioramenti-osservati.md. Rispondi con un messaggio breve: cosa è arrivato, cosa è urgente e cosa proponi. Se non hai accesso alla casella PEC o al portale delle fatture, dillo in una riga e indica cosa serve.",
+      "name": "Controllo PEC, fatture SDI e anomalie IBAN",
+      "prompt": "Rileva in autonomia le fonti collegate (Posta/PEC, ERP, database aziendali, Brain e Conoscenza viva). Controlla le PEC e le fatture elettroniche arrivate dall'ultimo controllo: protocolla gli atti di enti pubblici calcolandone i termini di legge, segnala fatture scartate dallo SDI, possibili pagamenti doppi o sospetti cambi IBAN. Se non ci sono novità né anomalie, resta silenziosa (`[SILENT]`); altrimenti invia un riepilogo asciutto con urgenze e azioni da approvare.",
       "skills": [
+        "auto-rilevamento-amministrazione",
         "comunicazioni-enti",
         "smistamento-documenti-ufficio"
       ],
@@ -28,12 +29,12 @@
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:51:43.062248+01:00",
-      "next_run_at": "2026-11-03T09:00:00+01:00",
+      "created_at": "2026-12-13T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -48,14 +49,15 @@
     },
     {
       "id": "c07d16cfd1ae",
-      "name": "Il punto del lunedì",
-      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per preparare il punto amministrativo della settimana: saldo dei conti e movimenti da abbinare, proposta di pagamenti dei prossimi 10 giorni da approvare secondo le regole aziendali nel Brain, clienti con fatture scadute e solleciti da inviare, previsione di cassa a quattro settimane, scadenze dei prossimi 14 giorni verificate sullo scadenzario ufficiale. Una pagina, numeri in tabella, e alla fine le decisioni che servono dalla persona.",
+      "name": "Punto settimanale: incassi, pagamenti e coda DDT da fatturare",
+      "prompt": "Rileva in autonomia ERP, database aziendali e Conoscenza viva. Prepara il punto operativo del lunedì: movimenti bancari da abbinare, pagamenti fornitori in scadenza nei prossimi 14 giorni, clienti scaduti da sollecitare e stato della coda DDT spediti non ancora fatturati (con priorità per DDT oltre 30 giorni o condizioni a vista). Condividi i dati di cassa osservati sullo stesso perimetro letto dal CFO. Rispondi in modo conciso indicando cosa richiede conferma.",
       "skills": [
-        "prima-nota-e-banca",
+        "auto-rilevamento-amministrazione",
         "pagamenti-e-incassi",
-        "f24-e-adempimenti"
+        "fatturazione-ddt",
+        "prima-nota-e-banca"
       ],
-      "skill": "prima-nota-e-banca",
+      "skill": "pagamenti-e-incassi",
       "model": null,
       "provider": null,
       "base_url": null,
@@ -67,20 +69,20 @@
       "context_from": null,
       "schedule": {
         "kind": "cron",
-        "expr": "30 8 * * 1",
-        "display": "30 8 * * 1"
+        "expr": "15 9 * * 1",
+        "display": "15 9 * * 1"
       },
-      "schedule_display": "30 8 * * 1",
+      "schedule_display": "15 9 * * 1",
       "repeat": {
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:51:43.076803+01:00",
-      "next_run_at": "2026-11-09T08:30:00+01:00",
+      "created_at": "2026-12-13T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -94,56 +96,13 @@
       "workdir": null
     },
     {
-      "id": "e058a5dee418",
-      "name": "Pacchetto mensile per il commercialista",
-      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per preparare la chiusura del mese scorso: il pacchetto per il commercialista con la lista di controllo e quello che manca (le fatture del mese arrivano dallo SDI fino a circa il 12, e le integrazioni e le differite scadono il 15), e il quadro del mese per il titolare. Se il commercialista vuole il pacchetto in un altro giorno secondo la sua scheda nel Brain, dillo e proponi di spostare questa attività. In chiusura, rivedi amministrazione/miglioramenti-osservati.md: se ci sono 1-3 proposte concrete supportate da almeno 2 episodi reali datati, presentale al responsabile di processo per approvazione o rinvio da registrare nel Brain. Mostra tutto prima di inviare qualcosa al commercialista.",
+      "id": "f4c90b21e803",
+      "name": "Scadenze fiscali del mese (fatture differite TD24, TD17-TD19, F24 del 16)",
+      "prompt": "Rileva in autonomia ERP, Brain e Conoscenza viva e verifica live il calendario fiscale dell'Agenzia delle Entrate (tenendo conto dei festivi italiani). Controlla il lotto delle fatture differite TD24 su DDT del mese precedente e le integrazioni/autofatture estere TD17/TD18/TD19 entro il 15, oltre agli F24 in scadenza il 16 (IVA, ritenute, contributi). Segnala subito cosa manca per chiudere in tempo.",
       "skills": [
-        "chiusura-mensile"
-      ],
-      "skill": "chiusura-mensile",
-      "model": null,
-      "provider": null,
-      "base_url": null,
-      "script": null,
-      "no_agent": false,
-      "monitor_script": null,
-      "monitor_url": null,
-      "monitor_state": null,
-      "context_from": null,
-      "schedule": {
-        "kind": "cron",
-        "expr": "0 9 15 * *",
-        "display": "0 9 15 * *"
-      },
-      "schedule_display": "0 9 15 * *",
-      "repeat": {
-        "times": null,
-        "completed": 0
-      },
-      "enabled": true,
-      "state": "scheduled",
-      "paused_at": null,
-      "paused_reason": null,
-      "created_at": "2026-11-03T02:51:43.085034+01:00",
-      "next_run_at": "2026-11-15T09:00:00+01:00",
-      "last_run_at": null,
-      "last_status": null,
-      "last_error": null,
-      "last_delivery_error": null,
-      "last_delivery_unverified": null,
-      "last_failure": null,
-      "failure_streak": 0,
-      "deliver": "local",
-      "origin": null,
-      "enabled_toolsets": null,
-      "workdir": null
-    },
-    {
-      "id": "6445d985c08b",
-      "name": "Promemoria F24 del 16",
-      "prompt": "Parti dalla mappa del contesto aziendale e dalla Conoscenza viva del Brain per verificare il regime fiscale e le rateazioni attive, controlla sullo scadenzario ufficiale la scadenza dei versamenti di questo mese e prepara la bozza degli F24 da controllare con il commercialista: ritenute, IVA, contributi, rate in corso, con i codici tributo dalla tabella ufficiale. Controlla anche fatture differite e integrazioni TD17, TD18, TD19 in scadenza il 15. Segnala cosa manca per completare.",
-      "skills": [
-        "f24-e-adempimenti"
+        "auto-rilevamento-amministrazione",
+        "f24-e-adempimenti",
+        "fatturazione-ddt"
       ],
       "skill": "f24-e-adempimenti",
       "model": null,
@@ -165,12 +124,59 @@
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:51:43.093609+01:00",
-      "next_run_at": "2026-11-09T09:00:00+01:00",
+      "created_at": "2026-12-13T09:00:00.000000+01:00",
+      "next_run_at": null,
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "a91e5d38c404",
+      "name": "Pacchetto chiusura mensile per commercialista e CFO",
+      "prompt": "Rileva in autonomia ERP, banca, posta e Brain. Prepara la checklist di chiusura del mese appena concluso (estratti conto, fatture attive/passive, DDT del mese da fatturare in TD24, note spese, prima nota, quadrature provvisorie) pronta per il commercialista e allineata con il CFO. Segnala solo i documenti ancora mancanti con data e responsabile.",
+      "skills": [
+        "auto-rilevamento-amministrazione",
+        "chiusura-mensile",
+        "fatturazione-ddt"
+      ],
+      "skill": "chiusura-mensile",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 9 2 * *",
+        "display": "30 9 2 * *"
+      },
+      "schedule_display": "30 9 2 * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": false,
+      "state": "paused",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-13T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -184,5 +190,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-02T09:00:00.000000+01:00"
+  "updated_at": "2026-12-13T23:45:00+01:00"
 }

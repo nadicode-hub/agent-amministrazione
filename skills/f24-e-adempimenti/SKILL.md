@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, F24, IVA, LIPE, Bollo, Intrastat]
-    related_skills: [prima-nota-e-banca, pagamenti-e-incassi, chiusura-mensile, personale-e-consulente]
+    related_skills: [auto-rilevamento-amministrazione, fatturazione-ddt, prima-nota-e-banca, pagamenti-e-incassi, chiusura-mensile, personale-e-consulente]
 ---
 
 # F24 e adempimenti periodici
@@ -15,7 +15,7 @@ invii telematici li decide e li fa il commercialista, o la persona responsabile
 dopo il suo via libera.
 
 Parti sempre dalla mappa del contesto aziendale e dalla Conoscenza viva del
-Brain (`company_brain_knowledge` via `tool_call`) per verificare il regime
+Brain (`company_brain_knowledge` diretto) per verificare il regime
 fiscale reale, la periodicità IVA, eventuali rateazioni attive e la divisione
 dei compiti con il commercialista. Prima di dare una data, verificala sempre
 sullo scadenzario ufficiale dell'Agenzia delle Entrate dell'anno in corso.
@@ -103,6 +103,4 @@ IVA, che sostituisce gran parte del DPR 633/1972: i riferimenti normativi su
 fatture e lettere cambiano. Quando citi un articolo, verifica che sia ancora
 quello in vigore.
 
-Se durante gli adempimenti emergono ritardi o errori ricorrenti (es. fatture
-estere trasmesse oltre il 10 del mese), annota in silenzio l'episodio datato in
-`amministrazione/miglioramenti-osservati.md` per la revisione mensile.
+Verifica sempre online sulle fonti ufficiali (Agenzia delle Entrate, INPS, INAIL) eventuali proroghe, nuovi codici tributo o modifiche annuali prima di confermare una scadenza. Se emergono eccezioni ricorrenti approvate dall'azienda, aggiornale nella Conoscenza viva del Brain.

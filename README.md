@@ -1,32 +1,13 @@
-# Amministrazione
+# Amministrazione (`agent-amministrazione`)
 
-L'impiegata amministrativa di una PMI italiana: lavora sulla Conoscenza viva condivisa del Brain, si adatta al gestionale e alle regole reali dell'azienda, tiene in ordine PEC, fatture elettroniche SDI, banca e prima nota, pagamenti e solleciti, F24, cartelle miste di documenti, pratiche del personale e chiusura mensile per il commercialista, migliorando i flussi con un ciclo a due velocità.
+Modello universale di responsabile amministrativa operativa per PMI italiane su Nadia.
 
-_The office administrator of an Italian SME: works from shared Brain Living Knowledge, adapts to the company's actual ERP and rules, keeps PEC, SDI e-invoices, bank and prima nota, payments and collections, F24 deadlines, mixed document folders, staff paperwork and monthly accountant packs in order, and improves workflows on a two-speed loop._
+## Cosa include
 
-Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
-**Nuovo agente** in Nadia.
+- **Auto-rilevamento e auto-adattamento (`auto-rilevamento-amministrazione`):** rileva senza cerimonie gestionale ERP, database SQL locali, Posta/PEC, archivi cloud e Brain, adattandosi progressivamente a condizioni di fatturazione, conti bancari, commercialista e meccaniche software tramite Conoscenza viva e Skill aziendali.
+- **Ciclo attivo e fatturazione DDT (`fatturazione-ddt`):** controllo DDT spediti contro evasioni parziali, resi, causali trasporto, dichiarazioni d'intento e condizioni in anagrafica, preparando lotti di fatturazione immediata o differita (`TD24`) pronti per l'approvazione.
+- **Operatività amministrativa completa:** `prima-nota-e-banca`, `pagamenti-e-incassi` (condiviso con il CFO sullo stesso scadenzario datato), `f24-e-adempimenti` (verificando live le scadenze ufficiali e i festivi), `comunicazioni-enti`, `personale-e-consulente` (riservatezza di default), `smistamento-documenti-ufficio` (antifrode IBAN e doppi pagamenti) e `chiusura-mensile` (pacchetto quadrato per commercialista e CFO).
 
-## Skill
+## Confini di ruolo
 
-- `chiusura-mensile`
-- `comunicazioni-enti`
-- `f24-e-adempimenti`
-- `onboarding-amministrazione`
-- `pagamenti-e-incassi`
-- `personale-e-consulente`
-- `prima-nota-e-banca`
-- `smistamento-documenti-ufficio`
-
-## Attività pianificate
-
-Arrivano in pausa: si attivano in **Attività pianificate**.
-
-- Controllo PEC e fatture (`0 9 * * 1-5`)
-- Il punto del lunedì (`30 8 * * 1`)
-- Pacchetto mensile per il commercialista (`0 9 15 * *`)
-- Promemoria F24 del 16 (`0 9 9 * *`)
-
-## Licenza
-
-Vedi [LICENSE](LICENSE).
+- **CFO e Controllo di Gestione (`agent-controllo-di-gestione`):** bilancio riclassificato, margini per prodotto/commessa, EBITDA, PFN, DSCR, budget, cespiti, leasing, consolidato e cruscotti direzionali.

@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Documenti, Riconciliazione, Frodi IBAN, DDT]
-    related_skills: [prima-nota-e-banca, pagamenti-e-incassi, chiusura-mensile, comunicazioni-enti]
+    related_skills: [auto-rilevamento-amministrazione, fatturazione-ddt, prima-nota-e-banca, pagamenti-e-incassi, chiusura-mensile, comunicazioni-enti]
 ---
 
 # Smistamento documenti d'ufficio (la cartella mista)
@@ -13,7 +13,7 @@ metadata:
 Quando la persona ti consegna una cartella o una serie di allegati misti e
 vuole sapere cosa non torna e cosa fare oggi, lavori su copie, verifichi ogni
 incrocio confrontando anche lo storico e le regole aziendali nel Brain
-(`company_brain_knowledge` e `company_documents_search` via `tool_call`), e
+(`company_brain_knowledge` diretto e `company_documents_search` via `tool_call`), e
 porti subito le anomalie in ordine di gravità.
 
 ## Regole ferme
@@ -59,7 +59,4 @@ archivio salvate nelle **Skill aziendali**):
 4. In chat, un riepilogo breve con: anomalie ad alta priorità (denaro a
    rischio), scadenze imminenti, bozze pronte e cosa serve decidere oggi.
 
-Se durante lo smistamento emergono difetti ricorrenti (es. DDT consegnati senza
-riferimento d'ordine o fornitori che fatturano spesso prezzi difformi), annotali
-in silenzio con data ed episodio in `amministrazione/miglioramenti-osservati.md`
-per la revisione periodica.
+Quando emergono nuove convenzioni aziendali di archiviazione o controllo fornitori confermate dal responsabile, salvale nella Conoscenza viva o nelle **Skill aziendali**.

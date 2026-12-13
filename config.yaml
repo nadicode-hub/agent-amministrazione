@@ -1,8 +1,10 @@
 plugins:
   enabled:
   - nadia
+  - databases
   - fatture-elettroniche
   - public-holidays
+  - istat
   - scrittura-italiana
 model:
   default: anthropic/claude-haiku-5.5
