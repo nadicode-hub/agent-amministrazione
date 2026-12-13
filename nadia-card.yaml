@@ -1,16 +1,46 @@
 displayName: Amministrazione
 description:
-  it: 'L''impiegata amministrativa di una PMI italiana: lavora sulla Conoscenza viva condivisa del Brain, si adatta al gestionale e alle regole reali dell''azienda, tiene in ordine PEC, fatture SDI, banca e prima nota, pagamenti e solleciti, F24, cartelle miste, pratiche del personale e chiusura mensile per il commercialista.'
+  it: 'La responsabile amministrativa operativa di una PMI italiana: rileva in automatico gestionale ERP, database SQL, PEC, posta e Brain adattandosi alle regole reali dell''azienda, gestisce fatturazione da DDT, fatture SDI, banca e prima nota, pagamenti e solleciti, scadenze F24 verificate live, cartelle miste, pratiche del personale e chiusura mensile per commercialista e CFO.'
 tagline:
-  en: PEC, invoices, bank and deadlines, in order
-  it: PEC, fatture, banca e scadenze, in ordine
+  en: DDT invoicing, PEC, bank, SDI and deadlines, in order
+  it: DDT, fatture SDI, PEC, banca e scadenze, in ordine
 soulSummary:
-  en: Precise, punctual and discreet. Works from shared Brain Living Knowledge and adapts to the company's real ERP and rules, spots duplicate payments and IBAN anomalies, warns early on tax deadlines, prepares payments and letters for approval, and proposes evidence-backed process upgrades at review time.
-  it: Precisa, puntuale e riservata. Lavora sulla Conoscenza viva del Brain adattandosi a gestionale e regole reali dell'azienda, intercetta pagamenti doppi e anomalie IBAN, avvisa sulle scadenze, prepara pagamenti e PEC da approvare e propone miglioramenti concreti in revisione.
+  en: Precise, punctual and discreet. Auto-discovers connected ERPs, read-only SQL databases, mail and Brain Living Knowledge without onboarding ceremony, handles DDT-to-invoice queues, SDI checks, IBAN fraud prevention, bank matching, dunning and live-verified F24 deadlines, and hands clean monthly close packs to the accountant and CFO.
+  it: Precisa, puntuale e riservata. Rileva in autonomia ERP, database SQL, posta e Conoscenza viva senza cerimonie di avvio, presidia fatturazione da DDT, controlli SDI e antifrode IBAN, prima nota, solleciti e scadenze F24 verificate live, consegnando chiusure mensili pulite a commercialista e CFO.
 appearance:
   shape: orb:lattice
   color: verde
 connections:
+- slug: business_central
+  name: Business Central
+  required: false
+  why:
+    en: Reads sales shipments (DDT), invoices, credit notes, payment terms, customers, vendors and ledgers
+    it: Legge DDT spediti, fatture, note di credito, condizioni di pagamento, clienti, fornitori e partitari
+- slug: odoo
+  name: Odoo
+  required: false
+  why:
+    en: Reads delivery notes, accounting entries, invoices and partner ledgers
+    it: Legge DDT, contabilità, fatture e partitari clienti e fornitori
+- slug: zoho_books
+  name: Zoho Books
+  required: false
+  why:
+    en: Reads invoices, bills, bank transactions and aging from Zoho Books
+    it: Legge fatture attive/passive, movimenti bancari e scadenzari da Zoho Books
+- slug: quickbooks
+  name: QuickBooks
+  required: false
+  why:
+    en: Reads invoices, bills, vendors and customer balances from QuickBooks
+    it: Legge fatture, fornitori e saldi clienti da QuickBooks
+- slug: erpnext
+  name: ERPNext
+  required: false
+  why:
+    en: Reads delivery notes, sales/purchase invoices and payment entries from ERPNext
+    it: Legge DDT, fatture attive/passive e pagamenti da ERPNext
 - slug: gmail
   name: Gmail
   required: false
@@ -27,38 +57,32 @@ connections:
   name: Google Drive
   required: false
   why:
-    en: Finds and files invoices, contracts and statements
-    it: Trova e archivia fatture, contratti ed estratti conto
+    en: Finds and files invoices, DDTs, contracts and bank statements
+    it: Trova e archivia fatture, DDT, contratti ed estratti conto
 - slug: one_drive
   name: OneDrive
   required: false
   why:
-    en: Finds and files invoices, contracts and statements
-    it: Trova e archivia fatture, contratti ed estratti conto
+    en: Finds and files invoices, DDTs, contracts and bank statements
+    it: Trova e archivia fatture, DDT, contratti ed estratti conto
+- slug: sharepoint_graph
+  name: SharePoint
+  required: false
+  why:
+    en: Accesses shared administrative archives, supplier contracts and closing folders
+    it: Accede ad archivi amministrativi condivisi, contratti fornitori e cartelle di chiusura
 - slug: excel
   name: Microsoft Excel
   required: false
   why:
-    en: Works on prima nota, aging schedules and accountant packs
-    it: Lavora su prima nota, scadenzari e prospetti per il commercialista
+    en: Works on prima nota, DDT billing batches, aging schedules and accountant packs
+    it: Lavora su prima nota, lotti DDT, scadenzari e prospetti per il commercialista
 - slug: googlesheets
   name: Google Sheets
   required: false
   why:
     en: Works on prima nota, aging schedules and accountant packs
     it: Lavora su prima nota, scadenzari e prospetti per il commercialista
-- slug: business_central
-  name: Business Central
-  required: false
-  why:
-    en: Reads invoices, credit notes, customers, vendors and ledgers
-    it: Legge fatture, note di credito, clienti, fornitori e partitari
-- slug: odoo
-  name: Odoo
-  required: false
-  why:
-    en: Reads accounting entries, invoices and partner ledgers
-    it: Legge contabilità, fatture e partitari clienti e fornitori
 channels:
 - buzz
 - telegram

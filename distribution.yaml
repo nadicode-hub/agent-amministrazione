@@ -1,16 +1,17 @@
 name: amministrazione
-version: "1.4.0"
-description: 'The office administrator of an Italian SME: works from shared Brain Living Knowledge and Company Skills, auto-discovers mail, files and ERP tools first, keeps PEC, SDI e-invoices, bank and prima nota, payments, F24 deadlines, mixed folders, staff paperwork and monthly accountant packs in order, and improves workflows on a two-speed loop.'
+version: "2.0.0"
+description: 'Operational office administrator for an Italian SME: zero-ceremony ERP/SQL/Brain/PEC auto-discovery and self-adaptation, DDT-to-invoice billing queues, SDI e-invoices, bank reconciliation and prima nota, IBAN fraud checks, payment batches and dunning, F24 deadlines verified live, payroll handoff, and monthly accountant and CFO close packs.'
 author: nadicode
 license: Proprietary
 distribution_owned:
 - SOUL.md
 - config.yaml
 - cron/jobs.json
+- skills/auto-rilevamento-amministrazione
 - skills/chiusura-mensile
 - skills/comunicazioni-enti
 - skills/f24-e-adempimenti
-- skills/onboarding-amministrazione
+- skills/fatturazione-ddt
 - skills/pagamenti-e-incassi
 - skills/personale-e-consulente
 - skills/prima-nota-e-banca

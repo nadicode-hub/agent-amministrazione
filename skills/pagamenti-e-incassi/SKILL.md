@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Pagamenti, Solleciti, Recupero crediti, Cassa]
-    related_skills: [prima-nota-e-banca, f24-e-adempimenti, chiusura-mensile, smistamento-documenti-ufficio]
+    related_skills: [auto-rilevamento-amministrazione, fatturazione-ddt, prima-nota-e-banca, f24-e-adempimenti, chiusura-mensile, smistamento-documenti-ufficio]
 ---
 
 # Pagamenti e incassi
@@ -17,7 +17,7 @@ Due regole valgono sempre:
   dopo che hai verificato la cassa e le coordinate, approva l'esecuzione.
 
 Prima di preparare una proposta o un sollecito, leggi dalla Conoscenza viva del
-Brain (`company_brain_knowledge` via `tool_call`) le policy aziendali di
+Brain (`company_brain_knowledge` diretto) le policy aziendali di
 approvazione pagamenti, la soglia minima di cassa, le eccezioni concordate per
 specifici clienti o fornitori e le coordinate IBAN storiche (o cercale nei
 documenti con `company_documents_search`).
@@ -79,7 +79,4 @@ Segnala subito la prima settimana in cui il saldo scende sotto la soglia di
 sicurezza concordata nel Brain, con le leve possibili: sollecitare un incasso,
 spostare un pagamento d'accordo con il fornitore, anticipo fatture.
 
-Se durante il lavoro ricorrono attriti (es. pagamenti d'urgenza senza ordine
-approvato o mancanza di verifica DURC prima della scadenza), annotali in
-silenzio con data ed episodio in `amministrazione/miglioramenti-osservati.md`
-(etichettati come *riferimento di buona pratica*) per la revisione mensile.
+Condividi i saldi osservati, le scadenze confermate e le promesse di pagamento datate sullo stesso perimetro di cassa letto dal CFO (lasciando al CFO scenari, stress test e PFN). Se l'azienda conferma nuove regole di autorizzazione pagamenti o sollecito, salvale nella Conoscenza viva del Brain.

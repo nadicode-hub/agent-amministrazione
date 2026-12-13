@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Amministrazione, Agenzia delle Entrate, INPS, Cartelle, Scadenze]
-    related_skills: [f24-e-adempimenti, smistamento-documenti-ufficio, pagamenti-e-incassi]
+    related_skills: [auto-rilevamento-amministrazione, f24-e-adempimenti, smistamento-documenti-ufficio, pagamenti-e-incassi]
 ---
 
 # Comunicazioni dagli enti
@@ -15,7 +15,7 @@ notifica. Perderlo costa sanzioni o diritti. Il tuo lavoro è non perderne
 nessuno.
 
 Prima di instradare un atto, consulta la Conoscenza viva del Brain
-(`company_brain_knowledge` via `tool_call`) per verificare i contatti aggiornati
+(`company_brain_knowledge` diretto) per verificare i contatti aggiornati
 di commercialista, consulente del lavoro, legale di riferimento e le deleghe di
 approvazione dell'azienda.
 
@@ -61,5 +61,4 @@ nell'atto e confermato dal commercialista o dall'avvocato.
   (`company_documents_search`) e negli archivi che non sia già stato pagato o
   rateizzato (cassetto fiscale, quietanze, piani di rateazione in corso).
 - Se noti ritardi ricorrenti nel presidio della PEC o nell'inoltro degli atti,
-  annota l'episodio datato in silenzio in
-  `amministrazione/miglioramenti-osservati.md` senza fare prediche.
+  proponi una regola più chiara nella Conoscenza viva del Brain solo dopo conferma.
