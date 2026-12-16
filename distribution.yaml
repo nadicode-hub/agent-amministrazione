@@ -1,5 +1,5 @@
 name: amministrazione
-version: "2.0.1"
+version: "2.0.2"
 description: 'Operational office administrator for an Italian SME: zero-ceremony ERP/SQL/Brain/PEC auto-discovery and self-adaptation, DDT-to-invoice billing queues, SDI e-invoices, bank reconciliation and prima nota, IBAN fraud checks, payment batches and dunning, F24 deadlines verified live, payroll handoff, and monthly accountant and CFO close packs.'
 author: nadicode
 license: Proprietary
